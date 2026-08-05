@@ -1,0 +1,4 @@
+*.csv
+*.xml
+*.pyc
+uv.lock
